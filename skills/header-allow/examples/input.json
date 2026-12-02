@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "accept",
+    "x-request-id",
+    "idempotency-key"
+  ],
+  "used": [
+    "accept",
+    "x-request-id"
+  ]
+}
